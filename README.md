@@ -1,2 +1,11 @@
 # Incubyte-Gmail-Compose-Assessment
-Traditional and BDD Test Cases for Gmail Compose Functionality with Positive and Negative Test Scenarios.
+
+This repository contains:
+
+Traditional Test Cases
+BDD Test Cases
+Positive Test Scenarios
+Negative Test Scenarios
+
+Scope:
+Testing Gmail Compose functionality for sending an email with subject "Incubyte" and body "QA test for Incubyte".
